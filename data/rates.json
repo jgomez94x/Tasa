@@ -1,9 +1,9 @@
 {
   "bcv": 939.92,
   "binance": {
-    "compra": 1060.24,
-    "venta": 1065.41,
-    "promedio": 1062.83
+    "compra": 1067.72,
+    "venta": 1068.77,
+    "promedio": 1068.24
   },
   "warnings": {
     "bcv": null,
@@ -33,15 +33,15 @@
               "Provincial"
             ],
             "method": "avg-highest-5-filtered",
-            "rate": 1060.24,
+            "rate": 1067.72,
             "sampleSize": 20,
             "rawSampleSize": 20,
             "samplePrices": [
-              1061,
-              1061,
-              1060.11,
-              1060,
-              1059.1
+              1068.1,
+              1068,
+              1067.6,
+              1067.5,
+              1067.4
             ],
             "ignoredOutliers": []
           }
@@ -66,15 +66,15 @@
               "Provincial"
             ],
             "method": "avg-lowest-5-filtered",
-            "rate": 1065.41,
+            "rate": 1068.77,
             "sampleSize": 20,
             "rawSampleSize": 20,
             "samplePrices": [
-              1063,
-              1065,
-              1066.3,
-              1066.37,
-              1066.38
+              1066,
+              1069,
+              1069.38,
+              1069.5,
+              1069.95
             ],
             "ignoredOutliers": []
           }
@@ -83,5 +83,5 @@
       }
     }
   },
-  "updatedAt": "2026-12-17T13:58:22.578Z"
+  "updatedAt": "2026-12-17T18:54:19.623Z"
 }
